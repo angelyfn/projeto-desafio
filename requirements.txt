@@ -1,0 +1,14 @@
+langchain
+langchain-groq
+langchain-openai
+langchain-community
+langchain-huggingface
+langchain-chroma
+langgraph
+chromadb
+pypdf
+mcp
+pydantic
+python-dotenv
+reportlab
+sentence-transformers
